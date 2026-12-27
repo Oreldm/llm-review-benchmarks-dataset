@@ -1,33 +1,19 @@
 {
-  "title": "LLM-Review.com Open AI Workflow, Agent & LLM Stack Benchmark Dataset (v1.0.0)",
-  "description": "Deterministic CC-BY-4.0 specification and pricing benchmark dataset covering 47 AI workflow automation, AI agent, LLM writing, voice, video, and creator SaaS platforms. Published by https://llm-review.com/.",
+  "title": "LLM-Review.com Open LLM & AI Stack Pricing Benchmarks (105 Platforms, 2026)",
+  "upload_type": "dataset",
+  "description": "Verified 2026 published pricing schedules, normalized 10k-unit costs, integration counts, hosting controls, and deterministic 0-100 Spec Scores across 105 LLM APIs and AI workflow/agent/coding/voice/video platforms. Live interactive database at https://llm-review.com/database/.",
   "creators": [
     {
-      "name": "LLM-Review.com"
+      "name": "Damari, Orel",
+      "affiliation": "LLM-Review.com"
     }
   ],
-  "license": "cc-by-4.0",
-  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
   "keywords": [
-    "LLM",
+    "LLM pricing",
+    "AI workflow automation",
     "AI agents",
-    "workflow automation",
-    "SaaS pricing",
-    "benchmarks",
-    "n8n",
-    "Make",
-    "Zapier"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "https://llm-review.com/",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://llm-review.com/methodology/spec-score/",
-      "relation": "isDocumentedBy",
-      "scheme": "url"
-    }
+    "SaaS benchmarks",
+    "token economics"
   ]
 }
