@@ -11,8 +11,8 @@
     "nativeIntegrations": 2000,
     "selfHostable": false,
     "sourceUrl": "https://www.make.com/en/pricing",
-    "partnerUrl": "https://www.make.com/en/pricing",
-    "partnerLabel": "Start free on Make.com",
+    "partnerUrl": "https://www.make.com/en/register?pc=llmreview",
+    "partnerLabel": "Get 1 Month Make Pro Free",
     "specScore": {
       "status": "scored",
       "overall": 91,
@@ -131,7 +131,7 @@
     "nativeIntegrations": 25,
     "selfHostable": false,
     "sourceUrl": "https://www.opus.pro/pricing",
-    "partnerUrl": "https://www.opus.pro/pricing",
+    "partnerUrl": "https://opus.pro/?via=orel",
     "partnerLabel": "Start free on OpusClip",
     "specScore": {
       "status": "scored",
@@ -155,7 +155,7 @@
     "nativeIntegrations": 100,
     "selfHostable": false,
     "sourceUrl": "https://customgpt.ai/pricing/",
-    "partnerUrl": "https://customgpt.ai/pricing/",
+    "partnerUrl": "https://customgpt.ai/?fpr=orel-cf069d",
     "partnerLabel": "Try CustomGPT.ai",
     "specScore": {
       "status": "scored",
@@ -2516,6 +2516,150 @@
       "range": [
         68,
         68
+      ]
+    }
+  },
+  {
+    "id": "hostinger-vps",
+    "name": "Hostinger KVM VPS",
+    "vendor": "Hostinger",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/hostinger-vps/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Flat monthly KVM VPS (vCPU, RAM, NVMe)",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://www.hostinger.com/vps-hosting",
+    "partnerUrl": "https://www.hostinger.com/vps-hosting",
+    "partnerLabel": "Deploy on Hostinger VPS",
+    "specScore": {
+      "status": "scored",
+      "overall": 89,
+      "coverage": 1.0,
+      "range": [
+        89,
+        89
+      ]
+    }
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "vendor": "DigitalOcean",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/digitalocean/",
+    "startingPriceUsd": 6,
+    "billingUnit": "Hourly/monthly Droplets, Managed DBs & GPU compute",
+    "nativeIntegrations": 85,
+    "selfHostable": true,
+    "sourceUrl": "https://www.digitalocean.com/pricing",
+    "partnerUrl": "https://www.digitalocean.com/pricing",
+    "partnerLabel": "Get $200 DigitalOcean Credit",
+    "specScore": {
+      "status": "scored",
+      "overall": 94,
+      "coverage": 1.0,
+      "range": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "id": "cloudways",
+    "name": "Cloudways",
+    "vendor": "DigitalOcean (Cloudways)",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/cloudways/",
+    "startingPriceUsd": 14,
+    "billingUnit": "Managed monthly cloud server (DO / AWS / GCP)",
+    "nativeIntegrations": 60,
+    "selfHostable": true,
+    "sourceUrl": "https://www.cloudways.com/en/pricing.php",
+    "partnerUrl": "https://www.cloudways.com/en/pricing.php",
+    "partnerLabel": "Try Cloudways Managed Cloud",
+    "specScore": {
+      "status": "scored",
+      "overall": 70,
+      "coverage": 1.0,
+      "range": [
+        70,
+        70
+      ]
+    }
+  },
+  {
+    "id": "runpod",
+    "name": "RunPod",
+    "vendor": "RunPod",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/runpod/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Per-second serverless GPU & per-hour Pod compute",
+    "nativeIntegrations": 55,
+    "selfHostable": true,
+    "sourceUrl": "https://www.runpod.io/pricing",
+    "partnerUrl": "https://www.runpod.io/pricing",
+    "partnerLabel": "Launch RunPod GPU",
+    "specScore": {
+      "status": "scored",
+      "overall": 87,
+      "coverage": 1.0,
+      "range": [
+        87,
+        87
+      ]
+    }
+  },
+  {
+    "id": "together-ai",
+    "name": "Together AI",
+    "vendor": "Together AI",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/together-ai/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Per 1M input/output tokens (or dedicated GPU clusters)",
+    "nativeIntegrations": 75,
+    "selfHostable": true,
+    "sourceUrl": "https://www.together.ai/pricing",
+    "partnerUrl": "https://www.together.ai/pricing",
+    "partnerLabel": "Try Together AI API",
+    "specScore": {
+      "status": "scored",
+      "overall": 94,
+      "coverage": 1.0,
+      "range": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "id": "fireworks-ai",
+    "name": "Fireworks AI",
+    "vendor": "Fireworks AI",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/fireworks-ai/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Per 1M tokens (serverless) or on-demand GPU deployments",
+    "nativeIntegrations": 70,
+    "selfHostable": true,
+    "sourceUrl": "https://fireworks.ai/pricing",
+    "partnerUrl": "https://fireworks.ai/pricing",
+    "partnerLabel": "Try Fireworks AI API",
+    "specScore": {
+      "status": "scored",
+      "overall": 92,
+      "coverage": 1.0,
+      "range": [
+        92,
+        92
       ]
     }
   }
