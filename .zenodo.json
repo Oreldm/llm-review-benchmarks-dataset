@@ -1,20 +1,35 @@
 {
-  "title": "LLM-Review.com Open LLM, AI Stack & Self-Hosting VPS Benchmarks (111 Platforms, 2026)",
+  "title": "LLM-Review.com — 2027 Open LLM API, AI Agent & Workflow Benchmark Dataset (111 Platforms)",
   "upload_type": "dataset",
-  "description": "Verified 2026 published pricing schedules, normalized 10k-unit costs, integration counts, hosting controls, and deterministic 0-100 Spec Scores across 111 LLM APIs, AI SaaS platforms, and AI Cloud/VPS self-hosting providers. Interactive database & Applied LLM Academy at https://llm-review.com/.",
+  "description": "Deterministic CC-BY-4.0 benchmark dataset comparing 111 LLM APIs, AI coding IDEs, AI workflow automation tools, RAG & agent builders, AI voice/video platforms, and AI cloud/VPS hosts compiled from published 2026-2027 vendor pricing schedules and documentation at https://llm-review.com/.",
   "creators": [
     {
       "name": "Damari, Orel",
       "affiliation": "LLM-Review.com"
     }
   ],
-  "license": "CC-BY-4.0",
+  "license": "cc-by-4.0",
+  "version": "2.0.0",
+  "publication_date": "2027-01-01",
   "keywords": [
-    "LLM pricing",
+    "LLM API pricing",
     "AI workflow automation",
     "AI agents",
-    "VPS self-hosting",
-    "RAG economics",
-    "SaaS benchmarks"
+    "AI coding IDE",
+    "RAG benchmarks",
+    "SaaS unit economics",
+    "2027 AI stack"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://llm-review.com/database/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://llm-review.com/llm-pricing/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }

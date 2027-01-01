@@ -2459,7 +2459,7 @@
     "nativeIntegrations": 25,
     "selfHostable": false,
     "sourceUrl": "https://www.submagic.co/pricing",
-    "partnerUrl": "https://www.submagic.co/pricing",
+    "partnerUrl": "https://submagic.co/?via=orel-1bcdd3",
     "partnerLabel": "Try Submagic free",
     "specScore": {
       "status": "scored",
@@ -2579,8 +2579,8 @@
     "nativeIntegrations": 60,
     "selfHostable": true,
     "sourceUrl": "https://www.cloudways.com/en/pricing.php",
-    "partnerUrl": "https://www.cloudways.com/en/pricing.php",
-    "partnerLabel": "Try Cloudways Managed Cloud",
+    "partnerUrl": "https://www.cloudways.com/en/?id=2273584",
+    "partnerLabel": "Try Cloudways Free (3-Day Trial)",
     "specScore": {
       "status": "scored",
       "overall": 70,
