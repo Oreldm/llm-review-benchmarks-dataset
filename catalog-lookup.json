@@ -2662,5 +2662,2861 @@
         92
       ]
     }
+  },
+  {
+    "id": "klap",
+    "name": "Klap",
+    "vendor": "Klap App",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/klap/",
+    "startingPriceUsd": 14.5,
+    "billingUnit": "Generated clips per month (up to 3-hour source videos)",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://klap.app/#pricing",
+    "partnerUrl": "https://klap.app/#pricing",
+    "partnerLabel": "Try Klap free",
+    "specScore": {
+      "status": "scored",
+      "overall": 73,
+      "coverage": 1.0,
+      "range": [
+        73,
+        73
+      ]
+    }
+  },
+  {
+    "id": "openai-gpt-5",
+    "name": "OpenAI GPT-5",
+    "vendor": "OpenAI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openai-gpt-5/",
+    "startingPriceUsd": 1.25,
+    "billingUnit": "$1.25/1M in \u00b7 $10/1M out",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Explore OpenAI GPT-5",
+    "specScore": {
+      "status": "scored",
+      "overall": 72,
+      "coverage": 1.0,
+      "range": [
+        72,
+        72
+      ]
+    }
+  },
+  {
+    "id": "openai-gpt-4-1",
+    "name": "OpenAI GPT-4.1",
+    "vendor": "OpenAI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openai-gpt-4-1/",
+    "startingPriceUsd": 2.0,
+    "billingUnit": "$2/1M in \u00b7 $8/1M out",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Explore OpenAI GPT-4.1",
+    "specScore": {
+      "status": "scored",
+      "overall": 72,
+      "coverage": 1.0,
+      "range": [
+        72,
+        72
+      ]
+    }
+  },
+  {
+    "id": "openai-gpt-4-1-mini",
+    "name": "OpenAI GPT-4.1 mini",
+    "vendor": "OpenAI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openai-gpt-4-1-mini/",
+    "startingPriceUsd": 0.4,
+    "billingUnit": "$0.40/1M in \u00b7 $1.60/1M out",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Explore OpenAI GPT-4.1 mini",
+    "specScore": {
+      "status": "scored",
+      "overall": 81,
+      "coverage": 1.0,
+      "range": [
+        81,
+        81
+      ]
+    }
+  },
+  {
+    "id": "openai-o3",
+    "name": "OpenAI o3",
+    "vendor": "OpenAI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openai-o3/",
+    "startingPriceUsd": 2.0,
+    "billingUnit": "$2/1M in \u00b7 $8/1M out",
+    "nativeIntegrations": 110,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Explore OpenAI o3",
+    "specScore": {
+      "status": "scored",
+      "overall": 72,
+      "coverage": 1.0,
+      "range": [
+        72,
+        72
+      ]
+    }
+  },
+  {
+    "id": "openai-o4-mini",
+    "name": "OpenAI o4-mini",
+    "vendor": "OpenAI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openai-o4-mini/",
+    "startingPriceUsd": 1.1,
+    "billingUnit": "$1.10/1M in \u00b7 $4.40/1M out",
+    "nativeIntegrations": 110,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Explore OpenAI o4-mini",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "claude-sonnet-4-5",
+    "name": "Claude Sonnet 4.5",
+    "vendor": "Anthropic",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/claude-sonnet-4-5/",
+    "startingPriceUsd": 3.0,
+    "billingUnit": "$3/1M in \u00b7 $15/1M out",
+    "nativeIntegrations": 115,
+    "selfHostable": false,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "partnerUrl": "https://www.anthropic.com/pricing",
+    "partnerLabel": "Explore Claude Sonnet 4.5",
+    "specScore": {
+      "status": "scored",
+      "overall": 70,
+      "coverage": 1.0,
+      "range": [
+        70,
+        70
+      ]
+    }
+  },
+  {
+    "id": "claude-opus-4",
+    "name": "Claude Opus 4",
+    "vendor": "Anthropic",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/claude-opus-4/",
+    "startingPriceUsd": 15.0,
+    "billingUnit": "$15/1M in \u00b7 $75/1M out",
+    "nativeIntegrations": 115,
+    "selfHostable": false,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "partnerUrl": "https://www.anthropic.com/pricing",
+    "partnerLabel": "Explore Claude Opus 4",
+    "specScore": {
+      "status": "scored",
+      "overall": 69,
+      "coverage": 1.0,
+      "range": [
+        69,
+        69
+      ]
+    }
+  },
+  {
+    "id": "claude-haiku-4-5",
+    "name": "Claude Haiku 4.5",
+    "vendor": "Anthropic",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/claude-haiku-4-5/",
+    "startingPriceUsd": 1.0,
+    "billingUnit": "$1/1M in \u00b7 $5/1M out",
+    "nativeIntegrations": 115,
+    "selfHostable": false,
+    "sourceUrl": "https://www.anthropic.com/pricing",
+    "partnerUrl": "https://www.anthropic.com/pricing",
+    "partnerLabel": "Explore Claude Haiku 4.5",
+    "specScore": {
+      "status": "scored",
+      "overall": 77,
+      "coverage": 1.0,
+      "range": [
+        77,
+        77
+      ]
+    }
+  },
+  {
+    "id": "gemini-2-5-flash-lite",
+    "name": "Gemini 2.5 Flash-Lite",
+    "vendor": "Google",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/gemini-2-5-flash-lite/",
+    "startingPriceUsd": 0.1,
+    "billingUnit": "$0.10/1M in \u00b7 $0.40/1M out",
+    "nativeIntegrations": 115,
+    "selfHostable": false,
+    "sourceUrl": "https://ai.google.dev/pricing",
+    "partnerUrl": "https://ai.google.dev/pricing",
+    "partnerLabel": "Explore Gemini 2.5 Flash-Lite",
+    "specScore": {
+      "status": "scored",
+      "overall": 97,
+      "coverage": 1.0,
+      "range": [
+        97,
+        97
+      ]
+    }
+  },
+  {
+    "id": "deepseek-v3-2",
+    "name": "DeepSeek V3.2",
+    "vendor": "DeepSeek",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/deepseek-v3-2/",
+    "startingPriceUsd": 0.28,
+    "billingUnit": "$0.28/1M in \u00b7 $0.42/1M out",
+    "nativeIntegrations": 95,
+    "selfHostable": true,
+    "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "partnerUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "partnerLabel": "Explore DeepSeek V3.2",
+    "specScore": {
+      "status": "scored",
+      "overall": 94,
+      "coverage": 1.0,
+      "range": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "id": "mistral-medium-3",
+    "name": "Mistral Medium 3",
+    "vendor": "Mistral AI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/mistral-medium-3/",
+    "startingPriceUsd": 0.4,
+    "billingUnit": "$0.40/1M in \u00b7 $2/1M out",
+    "nativeIntegrations": 85,
+    "selfHostable": true,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "partnerUrl": "https://mistral.ai/pricing",
+    "partnerLabel": "Explore Mistral Medium 3",
+    "specScore": {
+      "status": "scored",
+      "overall": 87,
+      "coverage": 1.0,
+      "range": [
+        87,
+        87
+      ]
+    }
+  },
+  {
+    "id": "mistral-codestral",
+    "name": "Mistral Codestral",
+    "vendor": "Mistral AI",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/mistral-codestral/",
+    "startingPriceUsd": 0.3,
+    "billingUnit": "$0.30/1M in \u00b7 $0.90/1M out",
+    "nativeIntegrations": 80,
+    "selfHostable": false,
+    "sourceUrl": "https://mistral.ai/pricing",
+    "partnerUrl": "https://mistral.ai/pricing",
+    "partnerLabel": "Explore Mistral Codestral",
+    "specScore": {
+      "status": "scored",
+      "overall": 86,
+      "coverage": 1.0,
+      "range": [
+        86,
+        86
+      ]
+    }
+  },
+  {
+    "id": "qwen-3-235b",
+    "name": "Qwen 3 235B MoE",
+    "vendor": "Alibaba Cloud",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/qwen-3-235b/",
+    "startingPriceUsd": 0.25,
+    "billingUnit": "$0.25/1M in \u00b7 $1.00/1M out",
+    "nativeIntegrations": 90,
+    "selfHostable": true,
+    "sourceUrl": "https://qwenlm.github.io/",
+    "partnerUrl": "https://qwenlm.github.io/",
+    "partnerLabel": "Explore Qwen 3 235B MoE",
+    "specScore": {
+      "status": "scored",
+      "overall": 94,
+      "coverage": 1.0,
+      "range": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "vendor": "OpenRouter Inc.",
+    "category": "llm-api",
+    "categoryLabel": "LLM APIs & Models",
+    "profile": "/tools/openrouter/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Pass-through model rate + 5% credit fee",
+    "nativeIntegrations": 300,
+    "selfHostable": false,
+    "sourceUrl": "https://openrouter.ai/pricing",
+    "partnerUrl": "https://openrouter.ai/pricing",
+    "partnerLabel": "Explore OpenRouter",
+    "specScore": {
+      "status": "scored",
+      "overall": 91,
+      "coverage": 1.0,
+      "range": [
+        91,
+        91
+      ]
+    }
+  },
+  {
+    "id": "apify",
+    "name": "Apify",
+    "vendor": "Apify Technologies",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/apify/",
+    "startingPriceUsd": 17,
+    "billingUnit": "Prepaid Compute Units (CUs) / Actor events",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://apify.com/pricing",
+    "partnerUrl": "https://apify.com/pricing",
+    "partnerLabel": "Try Apify",
+    "specScore": {
+      "status": "scored",
+      "overall": 87,
+      "coverage": 1.0,
+      "range": [
+        87,
+        87
+      ]
+    }
+  },
+  {
+    "id": "phantombuster",
+    "name": "PhantomBuster",
+    "vendor": "PhantomBuster",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/phantombuster/",
+    "startingPriceUsd": 56,
+    "billingUnit": "Execution hours/mo + active Phantom slots",
+    "nativeIntegrations": 65,
+    "selfHostable": false,
+    "sourceUrl": "https://phantombuster.com/pricing",
+    "partnerUrl": "https://phantombuster.com/pricing",
+    "partnerLabel": "Try PhantomBuster",
+    "specScore": {
+      "status": "scored",
+      "overall": 60,
+      "coverage": 1.0,
+      "range": [
+        60,
+        60
+      ]
+    }
+  },
+  {
+    "id": "browse-ai",
+    "name": "Browse AI",
+    "vendor": "Browse AI Inc.",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/browse-ai/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Monthly extraction credits",
+    "nativeIntegrations": 45,
+    "selfHostable": false,
+    "sourceUrl": "https://www.browse.ai/pricing",
+    "partnerUrl": "https://www.browse.ai/pricing",
+    "partnerLabel": "Try Browse AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 65,
+      "coverage": 1.0,
+      "range": [
+        65,
+        65
+      ]
+    }
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "vendor": "Mendable / Firecrawl",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/firecrawl/",
+    "startingPriceUsd": 16,
+    "billingUnit": "1 credit = 1 page scrape/crawl (+4 JSON extract)",
+    "nativeIntegrations": 50,
+    "selfHostable": true,
+    "sourceUrl": "https://www.firecrawl.dev/pricing",
+    "partnerUrl": "https://www.firecrawl.dev/pricing",
+    "partnerLabel": "Try Firecrawl",
+    "specScore": {
+      "status": "scored",
+      "overall": 88,
+      "coverage": 1.0,
+      "range": [
+        88,
+        88
+      ]
+    }
+  },
+  {
+    "id": "clay",
+    "name": "Clay",
+    "vendor": "Clay Labs Inc.",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/clay/",
+    "startingPriceUsd": 50,
+    "billingUnit": "Dual-meter: Data Credits + Workflow Actions",
+    "nativeIntegrations": 150,
+    "selfHostable": false,
+    "sourceUrl": "https://www.clay.com/pricing",
+    "partnerUrl": "https://www.clay.com/pricing",
+    "partnerLabel": "Try Clay",
+    "specScore": {
+      "status": "scored",
+      "overall": 63,
+      "coverage": 1.0,
+      "range": [
+        63,
+        63
+      ]
+    }
+  },
+  {
+    "id": "kestra",
+    "name": "Kestra",
+    "vendor": "Kestra Technologies",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/kestra/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Apache 2.0 self-hosted or Enterprise cluster",
+    "nativeIntegrations": 500,
+    "selfHostable": true,
+    "sourceUrl": "https://kestra.io/pricing",
+    "partnerUrl": "https://kestra.io/pricing",
+    "partnerLabel": "Try Kestra",
+    "specScore": {
+      "status": "scored",
+      "overall": 94,
+      "coverage": 1.0,
+      "range": [
+        94,
+        94
+      ]
+    }
+  },
+  {
+    "id": "temporal-cloud",
+    "name": "Temporal Cloud",
+    "vendor": "Temporal Technologies",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/temporal-cloud/",
+    "startingPriceUsd": 25,
+    "billingUnit": "$25-$50 per million state Actions + storage",
+    "nativeIntegrations": 40,
+    "selfHostable": true,
+    "sourceUrl": "https://temporal.io/pricing",
+    "partnerUrl": "https://temporal.io/pricing",
+    "partnerLabel": "Try Temporal Cloud",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "prefect-cloud",
+    "name": "Prefect Cloud",
+    "vendor": "Prefect Technologies",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/prefect-cloud/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Active flow runs + workspace seats",
+    "nativeIntegrations": 80,
+    "selfHostable": true,
+    "sourceUrl": "https://www.prefect.io/pricing",
+    "partnerUrl": "https://www.prefect.io/pricing",
+    "partnerLabel": "Try Prefect Cloud",
+    "specScore": {
+      "status": "scored",
+      "overall": 77,
+      "coverage": 1.0,
+      "range": [
+        77,
+        77
+      ]
+    }
+  },
+  {
+    "id": "taskade",
+    "name": "Taskade",
+    "vendor": "Taskade Inc.",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/taskade/",
+    "startingPriceUsd": 8,
+    "billingUnit": "Workspace seats + AI agent automations",
+    "nativeIntegrations": 50,
+    "selfHostable": false,
+    "sourceUrl": "https://www.taskade.com/pricing",
+    "partnerUrl": "https://www.taskade.com/pricing",
+    "partnerLabel": "Try Taskade",
+    "specScore": {
+      "status": "scored",
+      "overall": 81,
+      "coverage": 1.0,
+      "range": [
+        81,
+        81
+      ]
+    }
+  },
+  {
+    "id": "parabola",
+    "name": "Parabola",
+    "vendor": "Parabola.io",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/parabola/",
+    "startingPriceUsd": 80,
+    "billingUnit": "Published flows + monthly run credits",
+    "nativeIntegrations": 60,
+    "selfHostable": false,
+    "sourceUrl": "https://parabola.io/pricing",
+    "partnerUrl": "https://parabola.io/pricing",
+    "partnerLabel": "Try Parabola",
+    "specScore": {
+      "status": "scored",
+      "overall": 62,
+      "coverage": 1.0,
+      "range": [
+        62,
+        62
+      ]
+    }
+  },
+  {
+    "id": "zapier-central",
+    "name": "Zapier Agents",
+    "vendor": "Zapier Inc.",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/zapier-central/",
+    "startingPriceUsd": 33,
+    "billingUnit": "Monthly AI Agent activities across 7,000+ apps",
+    "nativeIntegrations": 7000,
+    "selfHostable": false,
+    "sourceUrl": "https://zapier.com/agents",
+    "partnerUrl": "https://zapier.com/agents",
+    "partnerLabel": "Try Zapier Agents",
+    "specScore": {
+      "status": "scored",
+      "overall": 77,
+      "coverage": 1.0,
+      "range": [
+        77,
+        77
+      ]
+    }
+  },
+  {
+    "id": "axiom-ai",
+    "name": "Axiom.ai",
+    "vendor": "Axiom Labs",
+    "category": "workflow",
+    "categoryLabel": "Workflow Automation",
+    "profile": "/tools/axiom-ai/",
+    "startingPriceUsd": 15,
+    "billingUnit": "Monthly browser runtime hours",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://axiom.ai/pricing",
+    "partnerUrl": "https://axiom.ai/pricing",
+    "partnerLabel": "Try Axiom.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 59,
+      "coverage": 1.0,
+      "range": [
+        59,
+        59
+      ]
+    }
+  },
+  {
+    "id": "chatbase",
+    "name": "Chatbase",
+    "vendor": "Chatbase Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/chatbase/",
+    "startingPriceUsd": 32,
+    "billingUnit": "Monthly AI message credits",
+    "nativeIntegrations": 40,
+    "selfHostable": false,
+    "sourceUrl": "https://www.chatbase.co/pricing",
+    "partnerUrl": "https://www.chatbase.co/pricing",
+    "partnerLabel": "Try Chatbase",
+    "specScore": {
+      "status": "scored",
+      "overall": 71,
+      "coverage": 1.0,
+      "range": [
+        71,
+        71
+      ]
+    }
+  },
+  {
+    "id": "botsonic",
+    "name": "Botsonic",
+    "vendor": "Writesonic Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/botsonic/",
+    "startingPriceUsd": 16,
+    "billingUnit": "Monthly AI messages + bots",
+    "nativeIntegrations": 35,
+    "selfHostable": false,
+    "sourceUrl": "https://writesonic.com/botsonic",
+    "partnerUrl": "https://writesonic.com/botsonic",
+    "partnerLabel": "Try Botsonic",
+    "specScore": {
+      "status": "scored",
+      "overall": 70,
+      "coverage": 1.0,
+      "range": [
+        70,
+        70
+      ]
+    }
+  },
+  {
+    "id": "crisp-ai",
+    "name": "Crisp AI",
+    "vendor": "Crisp IM SAS",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/crisp-ai/",
+    "startingPriceUsd": 25,
+    "billingUnit": "Flat per-workspace plan (unlimited seats on Essentials)",
+    "nativeIntegrations": 70,
+    "selfHostable": false,
+    "sourceUrl": "https://crisp.chat/en/pricing/",
+    "partnerUrl": "https://crisp.chat/en/pricing/",
+    "partnerLabel": "Try Crisp AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 73,
+      "coverage": 1.0,
+      "range": [
+        73,
+        73
+      ]
+    }
+  },
+  {
+    "id": "tidio-lyro",
+    "name": "Tidio Lyro AI",
+    "vendor": "Tidio LLC",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/tidio-lyro/",
+    "startingPriceUsd": 24,
+    "billingUnit": "Monthly Lyro AI conversations + human seat tier",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://www.tidio.com/pricing/",
+    "partnerUrl": "https://www.tidio.com/pricing/",
+    "partnerLabel": "Try Tidio Lyro AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 75,
+      "coverage": 1.0,
+      "range": [
+        75,
+        75
+      ]
+    }
+  },
+  {
+    "id": "zendesk-ai",
+    "name": "Zendesk AI",
+    "vendor": "Zendesk Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/zendesk-ai/",
+    "startingPriceUsd": 55,
+    "billingUnit": "Per-agent seat + automated resolutions",
+    "nativeIntegrations": 1200,
+    "selfHostable": false,
+    "sourceUrl": "https://www.zendesk.com/pricing/",
+    "partnerUrl": "https://www.zendesk.com/pricing/",
+    "partnerLabel": "Try Zendesk AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 64,
+      "coverage": 1.0,
+      "range": [
+        64,
+        64
+      ]
+    }
+  },
+  {
+    "id": "sierra-ai",
+    "name": "Sierra AI",
+    "vendor": "Sierra Technologies",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/sierra-ai/",
+    "startingPriceUsd": 500,
+    "billingUnit": "Outcome-based enterprise contracts",
+    "nativeIntegrations": 80,
+    "selfHostable": true,
+    "sourceUrl": "https://sierra.ai/",
+    "partnerUrl": "https://sierra.ai/",
+    "partnerLabel": "Try Sierra AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 69,
+      "coverage": 1.0,
+      "range": [
+        69,
+        69
+      ]
+    }
+  },
+  {
+    "id": "fathom-ai",
+    "name": "Fathom AI",
+    "vendor": "Fathom Video Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/fathom-ai/",
+    "startingPriceUsd": 15,
+    "billingUnit": "Per-user monthly seat",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://fathom.video/pricing",
+    "partnerUrl": "https://fathom.video/pricing",
+    "partnerLabel": "Try Fathom AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 82,
+      "coverage": 1.0,
+      "range": [
+        82,
+        82
+      ]
+    }
+  },
+  {
+    "id": "fireflies-ai",
+    "name": "Fireflies.ai",
+    "vendor": "Fireflies.ai Corp.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/fireflies-ai/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Per-seat monthly + AI credit add-ons",
+    "nativeIntegrations": 60,
+    "selfHostable": false,
+    "sourceUrl": "https://fireflies.ai/pricing",
+    "partnerUrl": "https://fireflies.ai/pricing",
+    "partnerLabel": "Try Fireflies.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 88,
+      "coverage": 1.0,
+      "range": [
+        88,
+        88
+      ]
+    }
+  },
+  {
+    "id": "otter-ai",
+    "name": "Otter.ai",
+    "vendor": "Otter.ai Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/otter-ai/",
+    "startingPriceUsd": 8.33,
+    "billingUnit": "Per-user seat + monthly transcription minutes",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://otter.ai/pricing",
+    "partnerUrl": "https://otter.ai/pricing",
+    "partnerLabel": "Try Otter.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "grain",
+    "name": "Grain",
+    "vendor": "Grain Intelligence",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/grain/",
+    "startingPriceUsd": 15,
+    "billingUnit": "Per-seat monthly",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://grain.com/pricing",
+    "partnerUrl": "https://grain.com/pricing",
+    "partnerLabel": "Try Grain",
+    "specScore": {
+      "status": "scored",
+      "overall": 79,
+      "coverage": 1.0,
+      "range": [
+        79,
+        79
+      ]
+    }
+  },
+  {
+    "id": "gong-ai",
+    "name": "Gong AI",
+    "vendor": "Gong.io Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/gong-ai/",
+    "startingPriceUsd": 108,
+    "billingUnit": "Annual platform fee + per-user seat license",
+    "nativeIntegrations": 150,
+    "selfHostable": false,
+    "sourceUrl": "https://www.gong.io/pricing/",
+    "partnerUrl": "https://www.gong.io/pricing/",
+    "partnerLabel": "Try Gong AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 62,
+      "coverage": 1.0,
+      "range": [
+        62,
+        62
+      ]
+    }
+  },
+  {
+    "id": "apollo-ai",
+    "name": "Apollo.io AI",
+    "vendor": "Apollo.io",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/apollo-ai/",
+    "startingPriceUsd": 49,
+    "billingUnit": "Per-user seat + monthly contact/AI credits",
+    "nativeIntegrations": 40,
+    "selfHostable": false,
+    "sourceUrl": "https://www.apollo.io/pricing",
+    "partnerUrl": "https://www.apollo.io/pricing",
+    "partnerLabel": "Try Apollo.io AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 68,
+      "coverage": 1.0,
+      "range": [
+        68,
+        68
+      ]
+    }
+  },
+  {
+    "id": "11x-ai",
+    "name": "11x AI",
+    "vendor": "11x.ai Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/11x-ai/",
+    "startingPriceUsd": 500,
+    "billingUnit": "Annual digital-worker contract",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://www.11x.ai/",
+    "partnerUrl": "https://www.11x.ai/",
+    "partnerLabel": "Try 11x AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 55,
+      "coverage": 1.0,
+      "range": [
+        55,
+        55
+      ]
+    }
+  },
+  {
+    "id": "artisan-ai",
+    "name": "Artisan AI",
+    "vendor": "Artisan AI Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/artisan-ai/",
+    "startingPriceUsd": 400,
+    "billingUnit": "Custom monthly/annual AI BDR tier",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://www.artisan.co/",
+    "partnerUrl": "https://www.artisan.co/",
+    "partnerLabel": "Try Artisan AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 55,
+      "coverage": 1.0,
+      "range": [
+        55,
+        55
+      ]
+    }
+  },
+  {
+    "id": "langfuse",
+    "name": "Langfuse",
+    "vendor": "Langfuse GmbH",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/langfuse/",
+    "startingPriceUsd": 0,
+    "billingUnit": "MIT self-hosted $0 or Cloud observations/mo",
+    "nativeIntegrations": 65,
+    "selfHostable": true,
+    "sourceUrl": "https://langfuse.com/pricing",
+    "partnerUrl": "https://langfuse.com/pricing",
+    "partnerLabel": "Try Langfuse",
+    "specScore": {
+      "status": "scored",
+      "overall": 92,
+      "coverage": 1.0,
+      "range": [
+        92,
+        92
+      ]
+    }
+  },
+  {
+    "id": "braintrust",
+    "name": "Braintrust",
+    "vendor": "Braintrust Data Inc.",
+    "category": "ai-agent",
+    "categoryLabel": "AI Agents & Data Ops",
+    "profile": "/tools/braintrust/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Monthly logged spans + team seats",
+    "nativeIntegrations": 50,
+    "selfHostable": true,
+    "sourceUrl": "https://www.braintrust.dev/pricing",
+    "partnerUrl": "https://www.braintrust.dev/pricing",
+    "partnerLabel": "Try Braintrust",
+    "specScore": {
+      "status": "scored",
+      "overall": 85,
+      "coverage": 1.0,
+      "range": [
+        85,
+        85
+      ]
+    }
+  },
+  {
+    "id": "openai-codex-cli",
+    "name": "OpenAI Codex CLI",
+    "vendor": "OpenAI",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/openai-codex-cli/",
+    "startingPriceUsd": 20,
+    "billingUnit": "ChatGPT Plus ($20) / Pro ($200) or raw OpenAI API",
+    "nativeIntegrations": 40,
+    "selfHostable": true,
+    "sourceUrl": "https://github.com/openai/codex",
+    "partnerUrl": "https://github.com/openai/codex",
+    "partnerLabel": "Try OpenAI Codex CLI",
+    "specScore": {
+      "status": "scored",
+      "overall": 90,
+      "coverage": 1.0,
+      "range": [
+        90,
+        90
+      ]
+    }
+  },
+  {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "vendor": "Google",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/gemini-cli/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free Google account quota or Gemini API BYOK",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli",
+    "partnerUrl": "https://github.com/google-gemini/gemini-cli",
+    "partnerLabel": "Try Gemini CLI",
+    "specScore": {
+      "status": "scored",
+      "overall": 97,
+      "coverage": 1.0,
+      "range": [
+        97,
+        97
+      ]
+    }
+  },
+  {
+    "id": "continue-dev",
+    "name": "Continue.dev",
+    "vendor": "Continue Dev Inc.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/continue-dev/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Apache 2.0 OSS BYOK or Team Hub ($10/dev)",
+    "nativeIntegrations": 80,
+    "selfHostable": true,
+    "sourceUrl": "https://www.continue.dev/pricing",
+    "partnerUrl": "https://www.continue.dev/pricing",
+    "partnerLabel": "Try Continue.dev",
+    "specScore": {
+      "status": "scored",
+      "overall": 99,
+      "coverage": 1.0,
+      "range": [
+        99,
+        99
+      ]
+    }
+  },
+  {
+    "id": "roo-code",
+    "name": "Roo Code",
+    "vendor": "Roo Code OSS",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/roo-code/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Apache 2.0 OSS extension + raw BYOK LLM API spend",
+    "nativeIntegrations": 60,
+    "selfHostable": true,
+    "sourceUrl": "https://roocode.com/",
+    "partnerUrl": "https://roocode.com/",
+    "partnerLabel": "Try Roo Code",
+    "specScore": {
+      "status": "scored",
+      "overall": 96,
+      "coverage": 1.0,
+      "range": [
+        96,
+        96
+      ]
+    }
+  },
+  {
+    "id": "sourcegraph-cody",
+    "name": "Sourcegraph Cody",
+    "vendor": "Sourcegraph Inc.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/sourcegraph-cody/",
+    "startingPriceUsd": 9,
+    "billingUnit": "Per-developer monthly seat",
+    "nativeIntegrations": 65,
+    "selfHostable": true,
+    "sourceUrl": "https://sourcegraph.com/pricing",
+    "partnerUrl": "https://sourcegraph.com/pricing",
+    "partnerLabel": "Try Sourcegraph Cody",
+    "specScore": {
+      "status": "scored",
+      "overall": 91,
+      "coverage": 1.0,
+      "range": [
+        91,
+        91
+      ]
+    }
+  },
+  {
+    "id": "amazon-q-developer",
+    "name": "Amazon Q Developer",
+    "vendor": "AWS",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/amazon-q-developer/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Free tier or $19/user/mo Pro",
+    "nativeIntegrations": 90,
+    "selfHostable": false,
+    "sourceUrl": "https://aws.amazon.com/q/developer/pricing/",
+    "partnerUrl": "https://aws.amazon.com/q/developer/pricing/",
+    "partnerLabel": "Try Amazon Q Developer",
+    "specScore": {
+      "status": "scored",
+      "overall": 89,
+      "coverage": 1.0,
+      "range": [
+        89,
+        89
+      ]
+    }
+  },
+  {
+    "id": "jetbrains-junie",
+    "name": "JetBrains Junie & AI",
+    "vendor": "JetBrains s.r.o.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/jetbrains-junie/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Monthly AI quota tier inside JetBrains IDEs",
+    "nativeIntegrations": 50,
+    "selfHostable": false,
+    "sourceUrl": "https://www.jetbrains.com/ai-ides/buy/",
+    "partnerUrl": "https://www.jetbrains.com/ai-ides/buy/",
+    "partnerLabel": "Try JetBrains Junie & AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 83,
+      "coverage": 1.0,
+      "range": [
+        83,
+        83
+      ]
+    }
+  },
+  {
+    "id": "qodo",
+    "name": "Qodo (CodiumAI)",
+    "vendor": "Qodo Ltd.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/qodo/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free Developer or $19/user/mo Teams",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://www.qodo.ai/pricing/",
+    "partnerUrl": "https://www.qodo.ai/pricing/",
+    "partnerLabel": "Try Qodo (CodiumAI)",
+    "specScore": {
+      "status": "scored",
+      "overall": 89,
+      "coverage": 1.0,
+      "range": [
+        89,
+        89
+      ]
+    }
+  },
+  {
+    "id": "coderabbit",
+    "name": "CodeRabbit",
+    "vendor": "CodeRabbit Inc.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/coderabbit/",
+    "startingPriceUsd": 12,
+    "billingUnit": "Per active committing developer/month",
+    "nativeIntegrations": 40,
+    "selfHostable": true,
+    "sourceUrl": "https://www.coderabbit.ai/pricing",
+    "partnerUrl": "https://www.coderabbit.ai/pricing",
+    "partnerLabel": "Try CodeRabbit",
+    "specScore": {
+      "status": "scored",
+      "overall": 80,
+      "coverage": 1.0,
+      "range": [
+        80,
+        80
+      ]
+    }
+  },
+  {
+    "id": "greptile",
+    "name": "Greptile",
+    "vendor": "Greptile Inc.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/greptile/",
+    "startingPriceUsd": 30,
+    "billingUnit": "Per active developer/month",
+    "nativeIntegrations": 30,
+    "selfHostable": true,
+    "sourceUrl": "https://www.greptile.com/pricing",
+    "partnerUrl": "https://www.greptile.com/pricing",
+    "partnerLabel": "Try Greptile",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "graphite-diamond",
+    "name": "Graphite Diamond",
+    "vendor": "Graphite Inc.",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/graphite-diamond/",
+    "startingPriceUsd": 20,
+    "billingUnit": "Per-user seat + AI review add-on",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://graphite.dev/pricing",
+    "partnerUrl": "https://graphite.dev/pricing",
+    "partnerLabel": "Try Graphite Diamond",
+    "specScore": {
+      "status": "scored",
+      "overall": 66,
+      "coverage": 1.0,
+      "range": [
+        66,
+        66
+      ]
+    }
+  },
+  {
+    "id": "firebase-studio",
+    "name": "Firebase Studio",
+    "vendor": "Google",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/firebase-studio/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free cloud workspaces + Google Cloud usage",
+    "nativeIntegrations": 60,
+    "selfHostable": false,
+    "sourceUrl": "https://firebase.studio/",
+    "partnerUrl": "https://firebase.studio/",
+    "partnerLabel": "Try Firebase Studio",
+    "specScore": {
+      "status": "scored",
+      "overall": 93,
+      "coverage": 1.0,
+      "range": [
+        93,
+        93
+      ]
+    }
+  },
+  {
+    "id": "pieces-dev",
+    "name": "Pieces for Developers",
+    "vendor": "Mesh Intelligent Tech",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/pieces-dev/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free local LTM or Pro Cloud tier",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://pieces.app/pricing",
+    "partnerUrl": "https://pieces.app/pricing",
+    "partnerLabel": "Try Pieces for Developers",
+    "specScore": {
+      "status": "scored",
+      "overall": 96,
+      "coverage": 1.0,
+      "range": [
+        96,
+        96
+      ]
+    }
+  },
+  {
+    "id": "supermaven",
+    "name": "Supermaven",
+    "vendor": "Cursor / Supermaven",
+    "category": "ai-coding",
+    "categoryLabel": "AI Coding & Builders",
+    "profile": "/tools/supermaven/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Flat $10/month Pro",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://supermaven.com/pricing",
+    "partnerUrl": "https://supermaven.com/pricing",
+    "partnerLabel": "Try Supermaven",
+    "specScore": {
+      "status": "scored",
+      "overall": 78,
+      "coverage": 1.0,
+      "range": [
+        78,
+        78
+      ]
+    }
+  },
+  {
+    "id": "semrush-ai",
+    "name": "Semrush ContentShake AI",
+    "vendor": "Semrush Holdings",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/semrush-ai/",
+    "startingPriceUsd": 60,
+    "billingUnit": "Flat $60/mo AI add-on (or Semrush suite from $139.95)",
+    "nativeIntegrations": 40,
+    "selfHostable": false,
+    "sourceUrl": "https://www.semrush.com/pricing/",
+    "partnerUrl": "https://www.semrush.com/pricing/",
+    "partnerLabel": "Try Semrush ContentShake AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 59,
+      "coverage": 1.0,
+      "range": [
+        59,
+        59
+      ]
+    }
+  },
+  {
+    "id": "ahrefs-ai",
+    "name": "Ahrefs AI Content Helper",
+    "vendor": "Ahrefs Pte. Ltd.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/ahrefs-ai/",
+    "startingPriceUsd": 29,
+    "billingUnit": "Included in Ahrefs plans (Starter $29 / Lite $129)",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://ahrefs.com/pricing",
+    "partnerUrl": "https://ahrefs.com/pricing",
+    "partnerLabel": "Try Ahrefs AI Content Helper",
+    "specScore": {
+      "status": "scored",
+      "overall": 52,
+      "coverage": 1.0,
+      "range": [
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "id": "clearscope",
+    "name": "Clearscope",
+    "vendor": "Clearscope Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/clearscope/",
+    "startingPriceUsd": 189,
+    "billingUnit": "Monthly content reports + inventory pages",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://www.clearscope.io/pricing",
+    "partnerUrl": "https://www.clearscope.io/pricing",
+    "partnerLabel": "Try Clearscope",
+    "specScore": {
+      "status": "scored",
+      "overall": 44,
+      "coverage": 1.0,
+      "range": [
+        44,
+        44
+      ]
+    }
+  },
+  {
+    "id": "marketmuse",
+    "name": "MarketMuse",
+    "vendor": "MarketMuse Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/marketmuse/",
+    "startingPriceUsd": 99,
+    "billingUnit": "Monthly queries & content briefs",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://www.marketmuse.com/pricing/",
+    "partnerUrl": "https://www.marketmuse.com/pricing/",
+    "partnerLabel": "Try MarketMuse",
+    "specScore": {
+      "status": "scored",
+      "overall": 52,
+      "coverage": 1.0,
+      "range": [
+        52,
+        52
+      ]
+    }
+  },
+  {
+    "id": "neuronwriter",
+    "name": "NeuronWriter",
+    "vendor": "Contadu / NeuronWriter",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/neuronwriter/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Monthly content analyses + AI credits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://neuronwriter.com/pricing/",
+    "partnerUrl": "https://neuronwriter.com/pricing/",
+    "partnerLabel": "Try NeuronWriter",
+    "specScore": {
+      "status": "scored",
+      "overall": 68,
+      "coverage": 1.0,
+      "range": [
+        68,
+        68
+      ]
+    }
+  },
+  {
+    "id": "se-ranking-ai",
+    "name": "SE Ranking AI Writer",
+    "vendor": "SE Ranking",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/se-ranking-ai/",
+    "startingPriceUsd": 52,
+    "billingUnit": "Core SEO suite ($52/mo annual) + Content Marketing add-on",
+    "nativeIntegrations": 35,
+    "selfHostable": false,
+    "sourceUrl": "https://seranking.com/subscription.html",
+    "partnerUrl": "https://seranking.com/subscription.html",
+    "partnerLabel": "Try SE Ranking AI Writer",
+    "specScore": {
+      "status": "scored",
+      "overall": 59,
+      "coverage": 1.0,
+      "range": [
+        59,
+        59
+      ]
+    }
+  },
+  {
+    "id": "quillbot",
+    "name": "QuillBot",
+    "vendor": "Learneo / QuillBot",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/quillbot/",
+    "startingPriceUsd": 4.17,
+    "billingUnit": "Flat monthly/annual individual subscription",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://quillbot.com/upgrade",
+    "partnerUrl": "https://quillbot.com/upgrade",
+    "partnerLabel": "Try QuillBot",
+    "specScore": {
+      "status": "scored",
+      "overall": 71,
+      "coverage": 1.0,
+      "range": [
+        71,
+        71
+      ]
+    }
+  },
+  {
+    "id": "wordtune",
+    "name": "Wordtune",
+    "vendor": "AI21 Labs",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/wordtune/",
+    "startingPriceUsd": 6.99,
+    "billingUnit": "Per-user monthly subscription",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://www.wordtune.com/plans",
+    "partnerUrl": "https://www.wordtune.com/plans",
+    "partnerLabel": "Try Wordtune",
+    "specScore": {
+      "status": "scored",
+      "overall": 71,
+      "coverage": 1.0,
+      "range": [
+        71,
+        71
+      ]
+    }
+  },
+  {
+    "id": "writer-com",
+    "name": "Writer.com",
+    "vendor": "Writer Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/writer-com/",
+    "startingPriceUsd": 18,
+    "billingUnit": "Per-user monthly seat",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://writer.com/pricing/",
+    "partnerUrl": "https://writer.com/pricing/",
+    "partnerLabel": "Try Writer.com",
+    "specScore": {
+      "status": "scored",
+      "overall": 80,
+      "coverage": 1.0,
+      "range": [
+        80,
+        80
+      ]
+    }
+  },
+  {
+    "id": "typeface",
+    "name": "Typeface AI",
+    "vendor": "Typeface Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/typeface/",
+    "startingPriceUsd": 49,
+    "billingUnit": "Workspace tier + brand kits",
+    "nativeIntegrations": 35,
+    "selfHostable": false,
+    "sourceUrl": "https://www.typeface.ai/pricing",
+    "partnerUrl": "https://www.typeface.ai/pricing",
+    "partnerLabel": "Try Typeface AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 57,
+      "coverage": 1.0,
+      "range": [
+        57,
+        57
+      ]
+    }
+  },
+  {
+    "id": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "vendor": "Beautiful.ai Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/beautiful-ai/",
+    "startingPriceUsd": 12,
+    "billingUnit": "Per-user monthly seat",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://www.beautiful.ai/pricing",
+    "partnerUrl": "https://www.beautiful.ai/pricing",
+    "partnerLabel": "Try Beautiful.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 72,
+      "coverage": 1.0,
+      "range": [
+        72,
+        72
+      ]
+    }
+  },
+  {
+    "id": "tome",
+    "name": "Tome",
+    "vendor": "Magical Tome Inc.",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/tome/",
+    "startingPriceUsd": 16,
+    "billingUnit": "Per-user seat (sales & pitch workflows)",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://tome.app/pricing",
+    "partnerUrl": "https://tome.app/pricing",
+    "partnerLabel": "Try Tome",
+    "specScore": {
+      "status": "scored",
+      "overall": 73,
+      "coverage": 1.0,
+      "range": [
+        73,
+        73
+      ]
+    }
+  },
+  {
+    "id": "pitch-ai",
+    "name": "Pitch",
+    "vendor": "Pitch Software GmbH",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/pitch-ai/",
+    "startingPriceUsd": 20,
+    "billingUnit": "Flat workspace plan (includes 2 seats)",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://pitch.com/pricing",
+    "partnerUrl": "https://pitch.com/pricing",
+    "partnerLabel": "Try Pitch",
+    "specScore": {
+      "status": "scored",
+      "overall": 79,
+      "coverage": 1.0,
+      "range": [
+        79,
+        79
+      ]
+    }
+  },
+  {
+    "id": "canva-magic-studio",
+    "name": "Canva Magic Studio",
+    "vendor": "Canva Pty Ltd",
+    "category": "ai-writing",
+    "categoryLabel": "AI Writing & Product",
+    "profile": "/tools/canva-magic-studio/",
+    "startingPriceUsd": 15,
+    "billingUnit": "Flat $15/mo Pro seat ($120/yr)",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://www.canva.com/pricing/",
+    "partnerUrl": "https://www.canva.com/pricing/",
+    "partnerLabel": "Try Canva Magic Studio",
+    "specScore": {
+      "status": "scored",
+      "overall": 88,
+      "coverage": 1.0,
+      "range": [
+        88,
+        88
+      ]
+    }
+  },
+  {
+    "id": "bland-ai",
+    "name": "Bland AI",
+    "vendor": "Bland AI Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/bland-ai/",
+    "startingPriceUsd": 0,
+    "billingUnit": "$0.09/connected minute (pay-as-you-go)",
+    "nativeIntegrations": 45,
+    "selfHostable": false,
+    "sourceUrl": "https://www.bland.ai/pricing",
+    "partnerUrl": "https://www.bland.ai/pricing",
+    "partnerLabel": "Try Bland AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 69,
+      "coverage": 1.0,
+      "range": [
+        69,
+        69
+      ]
+    }
+  },
+  {
+    "id": "synthflow-ai",
+    "name": "Synthflow AI",
+    "vendor": "Synthflow AI GmbH",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/synthflow-ai/",
+    "startingPriceUsd": 29,
+    "billingUnit": "Monthly voice minutes bundle",
+    "nativeIntegrations": 55,
+    "selfHostable": false,
+    "sourceUrl": "https://synthflow.ai/pricing",
+    "partnerUrl": "https://synthflow.ai/pricing",
+    "partnerLabel": "Try Synthflow AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 63,
+      "coverage": 1.0,
+      "range": [
+        63,
+        63
+      ]
+    }
+  },
+  {
+    "id": "hume-ai",
+    "name": "Hume AI (EVI)",
+    "vendor": "Hume AI Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/hume-ai/",
+    "startingPriceUsd": 3,
+    "billingUnit": "Minutes of Empathic Voice Interface (EVI) + Octave TTS",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://www.hume.ai/pricing",
+    "partnerUrl": "https://www.hume.ai/pricing",
+    "partnerLabel": "Try Hume AI (EVI)",
+    "specScore": {
+      "status": "scored",
+      "overall": 74,
+      "coverage": 1.0,
+      "range": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "id": "rime-ai",
+    "name": "Rime AI",
+    "vendor": "Rime Labs Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/rime-ai/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-character TTS API (Arcana / Mist v2)",
+    "nativeIntegrations": 25,
+    "selfHostable": true,
+    "sourceUrl": "https://www.rime.ai/pricing",
+    "partnerUrl": "https://www.rime.ai/pricing",
+    "partnerLabel": "Try Rime AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "openai-realtime-api",
+    "name": "OpenAI Realtime API",
+    "vendor": "OpenAI",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/openai-realtime-api/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Audio input/output tokens (~$0.06-$0.30/min)",
+    "nativeIntegrations": 110,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/api/pricing/",
+    "partnerUrl": "https://openai.com/api/pricing/",
+    "partnerLabel": "Try OpenAI Realtime API",
+    "specScore": {
+      "status": "scored",
+      "overall": 68,
+      "coverage": 1.0,
+      "range": [
+        68,
+        68
+      ]
+    }
+  },
+  {
+    "id": "google-chirp-3",
+    "name": "Google Cloud Chirp 3",
+    "vendor": "Google Cloud",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/google-chirp-3/",
+    "startingPriceUsd": 4,
+    "billingUnit": "$16-$30 per 1M characters (HD voices)",
+    "nativeIntegrations": 100,
+    "selfHostable": false,
+    "sourceUrl": "https://cloud.google.com/text-to-speech/pricing",
+    "partnerUrl": "https://cloud.google.com/text-to-speech/pricing",
+    "partnerLabel": "Try Google Cloud Chirp 3",
+    "specScore": {
+      "status": "scored",
+      "overall": 82,
+      "coverage": 1.0,
+      "range": [
+        82,
+        82
+      ]
+    }
+  },
+  {
+    "id": "resemble-ai",
+    "name": "Resemble AI",
+    "vendor": "Resemble AI Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/resemble-ai/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Pay-as-you-go seconds ($0.006/sec) or Creator $19/mo",
+    "nativeIntegrations": 30,
+    "selfHostable": true,
+    "sourceUrl": "https://www.resemble.ai/pricing/",
+    "partnerUrl": "https://www.resemble.ai/pricing/",
+    "partnerLabel": "Try Resemble AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "lovo-ai",
+    "name": "LOVO AI (Genny)",
+    "vendor": "LOVO Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/lovo-ai/",
+    "startingPriceUsd": 24,
+    "billingUnit": "Annual hours of voice generation",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://lovo.ai/pricing",
+    "partnerUrl": "https://lovo.ai/pricing",
+    "partnerLabel": "Try LOVO AI (Genny)",
+    "specScore": {
+      "status": "scored",
+      "overall": 61,
+      "coverage": 1.0,
+      "range": [
+        61,
+        61
+      ]
+    }
+  },
+  {
+    "id": "listnr",
+    "name": "Listnr AI",
+    "vendor": "Listnr Technologies",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/listnr/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Monthly words/characters + podcast hosting",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://listnr.ai/pricing",
+    "partnerUrl": "https://listnr.ai/pricing",
+    "partnerLabel": "Try Listnr AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 63,
+      "coverage": 1.0,
+      "range": [
+        63,
+        63
+      ]
+    }
+  },
+  {
+    "id": "podcastle",
+    "name": "Podcastle AI",
+    "vendor": "Podcastle Inc.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/podcastle/",
+    "startingPriceUsd": 11.99,
+    "billingUnit": "Monthly audio/video studio hours + AI tools",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://podcastle.ai/pricing",
+    "partnerUrl": "https://podcastle.ai/pricing",
+    "partnerLabel": "Try Podcastle AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 67,
+      "coverage": 1.0,
+      "range": [
+        67,
+        67
+      ]
+    }
+  },
+  {
+    "id": "speechmatics",
+    "name": "Speechmatics",
+    "vendor": "Speechmatics Ltd.",
+    "category": "voice",
+    "categoryLabel": "AI Voice & Audio",
+    "profile": "/tools/speechmatics/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-hour STT ($0.24-$0.40/hr batch/real-time)",
+    "nativeIntegrations": 35,
+    "selfHostable": true,
+    "sourceUrl": "https://www.speechmatics.com/pricing",
+    "partnerUrl": "https://www.speechmatics.com/pricing",
+    "partnerLabel": "Try Speechmatics",
+    "specScore": {
+      "status": "scored",
+      "overall": 77,
+      "coverage": 1.0,
+      "range": [
+        77,
+        77
+      ]
+    }
+  },
+  {
+    "id": "vizard-ai",
+    "name": "Vizard.ai",
+    "vendor": "Vizard Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/vizard-ai/",
+    "startingPriceUsd": 14.5,
+    "billingUnit": "Monthly shared clipping credits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://vizard.ai/pricing",
+    "partnerUrl": "https://vizard.ai/pricing",
+    "partnerLabel": "Try Vizard.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 71,
+      "coverage": 1.0,
+      "range": [
+        71,
+        71
+      ]
+    }
+  },
+  {
+    "id": "munch-ai",
+    "name": "Munch AI",
+    "vendor": "Munch Studio",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/munch-ai/",
+    "startingPriceUsd": 38,
+    "billingUnit": "Monthly video repurposing minutes + brand kits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://www.getmunch.com/pricing",
+    "partnerUrl": "https://www.getmunch.com/pricing",
+    "partnerLabel": "Try Munch AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 57,
+      "coverage": 1.0,
+      "range": [
+        57,
+        57
+      ]
+    }
+  },
+  {
+    "id": "captions-ai",
+    "name": "Captions.ai",
+    "vendor": "Mirage / Captions",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/captions-ai/",
+    "startingPriceUsd": 9.99,
+    "billingUnit": "Monthly AI credits (200-5,600 credits)",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://www.captions.ai/pricing",
+    "partnerUrl": "https://www.captions.ai/pricing",
+    "partnerLabel": "Try Captions.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 62,
+      "coverage": 1.0,
+      "range": [
+        62,
+        62
+      ]
+    }
+  },
+  {
+    "id": "veo-3-api",
+    "name": "Google Veo 3 API",
+    "vendor": "Google DeepMind",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/veo-3-api/",
+    "startingPriceUsd": 15,
+    "billingUnit": "Per generated video second (Vertex AI / Gemini API)",
+    "nativeIntegrations": 60,
+    "selfHostable": false,
+    "sourceUrl": "https://ai.google.dev/pricing",
+    "partnerUrl": "https://ai.google.dev/pricing",
+    "partnerLabel": "Try Google Veo 3 API",
+    "specScore": {
+      "status": "scored",
+      "overall": 72,
+      "coverage": 1.0,
+      "range": [
+        72,
+        72
+      ]
+    }
+  },
+  {
+    "id": "openai-sora",
+    "name": "OpenAI Sora",
+    "vendor": "OpenAI",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/openai-sora/",
+    "startingPriceUsd": 20,
+    "billingUnit": "ChatGPT Plus ($20) / Pro ($200) credits or Sora API",
+    "nativeIntegrations": 50,
+    "selfHostable": false,
+    "sourceUrl": "https://openai.com/sora/",
+    "partnerUrl": "https://openai.com/sora/",
+    "partnerLabel": "Try OpenAI Sora",
+    "specScore": {
+      "status": "scored",
+      "overall": 71,
+      "coverage": 1.0,
+      "range": [
+        71,
+        71
+      ]
+    }
+  },
+  {
+    "id": "hailuo-ai",
+    "name": "Hailuo AI (MiniMax)",
+    "vendor": "MiniMax",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/hailuo-ai/",
+    "startingPriceUsd": 9.99,
+    "billingUnit": "Monthly video generation credits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://hailuoai.video/",
+    "partnerUrl": "https://hailuoai.video/",
+    "partnerLabel": "Try Hailuo AI (MiniMax)",
+    "specScore": {
+      "status": "scored",
+      "overall": 70,
+      "coverage": 1.0,
+      "range": [
+        70,
+        70
+      ]
+    }
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/midjourney/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Monthly GPU Fast Hours + Relaxed mode",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://docs.midjourney.com/docs/plans",
+    "partnerUrl": "https://docs.midjourney.com/docs/plans",
+    "partnerLabel": "Try Midjourney",
+    "specScore": {
+      "status": "scored",
+      "overall": 59,
+      "coverage": 1.0,
+      "range": [
+        59,
+        59
+      ]
+    }
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "vendor": "Ideogram AI",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/ideogram/",
+    "startingPriceUsd": 7,
+    "billingUnit": "Monthly priority image credits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://ideogram.ai/pricing",
+    "partnerUrl": "https://ideogram.ai/pricing",
+    "partnerLabel": "Try Ideogram",
+    "specScore": {
+      "status": "scored",
+      "overall": 82,
+      "coverage": 1.0,
+      "range": [
+        82,
+        82
+      ]
+    }
+  },
+  {
+    "id": "flux-pro-bfl",
+    "name": "FLUX Pro (Black Forest Labs)",
+    "vendor": "Black Forest Labs",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/flux-pro-bfl/",
+    "startingPriceUsd": 5,
+    "billingUnit": "$0.03-$0.06 per generated image via API",
+    "nativeIntegrations": 70,
+    "selfHostable": true,
+    "sourceUrl": "https://bfl.ai/pricing",
+    "partnerUrl": "https://bfl.ai/pricing",
+    "partnerLabel": "Try FLUX Pro (Black Forest Labs)",
+    "specScore": {
+      "status": "scored",
+      "overall": 89,
+      "coverage": 1.0,
+      "range": [
+        89,
+        89
+      ]
+    }
+  },
+  {
+    "id": "leonardo-ai",
+    "name": "Leonardo AI",
+    "vendor": "Canva / Leonardo",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/leonardo-ai/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Monthly fast tokens",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://leonardo.ai/pricing",
+    "partnerUrl": "https://leonardo.ai/pricing",
+    "partnerLabel": "Try Leonardo AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 79,
+      "coverage": 1.0,
+      "range": [
+        79,
+        79
+      ]
+    }
+  },
+  {
+    "id": "recraft",
+    "name": "Recraft AI",
+    "vendor": "Recraft Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/recraft/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Monthly image/SVG vector units",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://www.recraft.ai/pricing",
+    "partnerUrl": "https://www.recraft.ai/pricing",
+    "partnerLabel": "Try Recraft AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 79,
+      "coverage": 1.0,
+      "range": [
+        79,
+        79
+      ]
+    }
+  },
+  {
+    "id": "krea-ai",
+    "name": "Krea AI",
+    "vendor": "Krea AI Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/krea-ai/",
+    "startingPriceUsd": 8,
+    "billingUnit": "Monthly compute units (images, video & upscaling)",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://www.krea.ai/pricing",
+    "partnerUrl": "https://www.krea.ai/pricing",
+    "partnerLabel": "Try Krea AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 69,
+      "coverage": 1.0,
+      "range": [
+        69,
+        69
+      ]
+    }
+  },
+  {
+    "id": "veed-io",
+    "name": "VEED.io",
+    "vendor": "VEED Ltd.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/veed-io/",
+    "startingPriceUsd": 12,
+    "billingUnit": "Per-user monthly seat + AI credits",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://www.veed.io/pricing",
+    "partnerUrl": "https://www.veed.io/pricing",
+    "partnerLabel": "Try VEED.io",
+    "specScore": {
+      "status": "scored",
+      "overall": 74,
+      "coverage": 1.0,
+      "range": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "id": "fliki",
+    "name": "Fliki AI",
+    "vendor": "Fliki Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/fliki/",
+    "startingPriceUsd": 21,
+    "billingUnit": "Monthly video/audio credits",
+    "nativeIntegrations": 20,
+    "selfHostable": false,
+    "sourceUrl": "https://fliki.ai/pricing",
+    "partnerUrl": "https://fliki.ai/pricing",
+    "partnerLabel": "Try Fliki AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 67,
+      "coverage": 1.0,
+      "range": [
+        67,
+        67
+      ]
+    }
+  },
+  {
+    "id": "pictory",
+    "name": "Pictory.ai",
+    "vendor": "Pictory Corp.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/pictory/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Monthly video minutes / credits",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://pictory.ai/pricing",
+    "partnerUrl": "https://pictory.ai/pricing",
+    "partnerLabel": "Try Pictory.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 66,
+      "coverage": 1.0,
+      "range": [
+        66,
+        66
+      ]
+    }
+  },
+  {
+    "id": "colossyan",
+    "name": "Colossyan",
+    "vendor": "Colossyan Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/colossyan/",
+    "startingPriceUsd": 19,
+    "billingUnit": "Monthly avatar video minutes",
+    "nativeIntegrations": 25,
+    "selfHostable": false,
+    "sourceUrl": "https://www.colossyan.com/pricing",
+    "partnerUrl": "https://www.colossyan.com/pricing",
+    "partnerLabel": "Try Colossyan",
+    "specScore": {
+      "status": "scored",
+      "overall": 60,
+      "coverage": 1.0,
+      "range": [
+        60,
+        60
+      ]
+    }
+  },
+  {
+    "id": "d-id",
+    "name": "D-ID",
+    "vendor": "D-ID Ltd.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/d-id/",
+    "startingPriceUsd": 4.7,
+    "billingUnit": "Monthly video/streaming minutes",
+    "nativeIntegrations": 30,
+    "selfHostable": false,
+    "sourceUrl": "https://www.d-id.com/pricing/",
+    "partnerUrl": "https://www.d-id.com/pricing/",
+    "partnerLabel": "Try D-ID",
+    "specScore": {
+      "status": "scored",
+      "overall": 80,
+      "coverage": 1.0,
+      "range": [
+        80,
+        80
+      ]
+    }
+  },
+  {
+    "id": "tavus",
+    "name": "Tavus",
+    "vendor": "Tavus Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/tavus/",
+    "startingPriceUsd": 39,
+    "billingUnit": "Monthly personalized video & CVI conversational minutes",
+    "nativeIntegrations": 35,
+    "selfHostable": false,
+    "sourceUrl": "https://www.tavus.io/pricing",
+    "partnerUrl": "https://www.tavus.io/pricing",
+    "partnerLabel": "Try Tavus",
+    "specScore": {
+      "status": "scored",
+      "overall": 68,
+      "coverage": 1.0,
+      "range": [
+        68,
+        68
+      ]
+    }
+  },
+  {
+    "id": "arcads",
+    "name": "Arcads AI",
+    "vendor": "Arcads SAS",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/arcads/",
+    "startingPriceUsd": 110,
+    "billingUnit": "Monthly UGC AI actor videos",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://www.arcads.ai/",
+    "partnerUrl": "https://www.arcads.ai/",
+    "partnerLabel": "Try Arcads AI",
+    "specScore": {
+      "status": "scored",
+      "overall": 49,
+      "coverage": 1.0,
+      "range": [
+        49,
+        49
+      ]
+    }
+  },
+  {
+    "id": "hedra",
+    "name": "Hedra",
+    "vendor": "Hedra Inc.",
+    "category": "video",
+    "categoryLabel": "AI Video & Editing",
+    "profile": "/tools/hedra/",
+    "startingPriceUsd": 8,
+    "billingUnit": "Monthly video generation credits",
+    "nativeIntegrations": 15,
+    "selfHostable": false,
+    "sourceUrl": "https://www.hedra.com/pricing",
+    "partnerUrl": "https://www.hedra.com/pricing",
+    "partnerLabel": "Try Hedra",
+    "specScore": {
+      "status": "scored",
+      "overall": 73,
+      "coverage": 1.0,
+      "range": [
+        73,
+        73
+      ]
+    }
+  },
+  {
+    "id": "hetzner-cloud",
+    "name": "Hetzner Cloud",
+    "vendor": "Hetzner Online GmbH",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/hetzner-cloud/",
+    "startingPriceUsd": 4.5,
+    "billingUnit": "Hourly/monthly cloud VPS (EUR/USD)",
+    "nativeIntegrations": 45,
+    "selfHostable": true,
+    "sourceUrl": "https://www.hetzner.com/cloud/",
+    "partnerUrl": "https://www.hetzner.com/cloud/",
+    "partnerLabel": "Try Hetzner Cloud",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "vultr",
+    "name": "Vultr",
+    "vendor": "Constant Company LLC",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/vultr/",
+    "startingPriceUsd": 6,
+    "billingUnit": "Hourly/monthly cloud compute & bare-metal GPUs",
+    "nativeIntegrations": 50,
+    "selfHostable": true,
+    "sourceUrl": "https://www.vultr.com/pricing/",
+    "partnerUrl": "https://www.vultr.com/pricing/",
+    "partnerLabel": "Try Vultr",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "linode-akamai",
+    "name": "Akamai Cloud (Linode)",
+    "vendor": "Akamai Technologies",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/linode-akamai/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Hourly/monthly predictable cloud compute",
+    "nativeIntegrations": 50,
+    "selfHostable": true,
+    "sourceUrl": "https://www.linode.com/pricing/",
+    "partnerUrl": "https://www.linode.com/pricing/",
+    "partnerLabel": "Try Akamai Cloud (Linode)",
+    "specScore": {
+      "status": "scored",
+      "overall": 76,
+      "coverage": 1.0,
+      "range": [
+        76,
+        76
+      ]
+    }
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "vendor": "Railway Corp.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/railway/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Usage-based RAM/vCPU per second ($5 Hobby credit)",
+    "nativeIntegrations": 65,
+    "selfHostable": false,
+    "sourceUrl": "https://railway.com/pricing",
+    "partnerUrl": "https://railway.com/pricing",
+    "partnerLabel": "Try Railway",
+    "specScore": {
+      "status": "scored",
+      "overall": 74,
+      "coverage": 1.0,
+      "range": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "vendor": "Render Services Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/render/",
+    "startingPriceUsd": 7,
+    "billingUnit": "Per-service instance tier + seat fee on Pro",
+    "nativeIntegrations": 60,
+    "selfHostable": false,
+    "sourceUrl": "https://render.com/pricing",
+    "partnerUrl": "https://render.com/pricing",
+    "partnerLabel": "Try Render",
+    "specScore": {
+      "status": "scored",
+      "overall": 75,
+      "coverage": 1.0,
+      "range": [
+        75,
+        75
+      ]
+    }
+  },
+  {
+    "id": "fly-io",
+    "name": "Fly.io",
+    "vendor": "Fly.io Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/fly-io/",
+    "startingPriceUsd": 5,
+    "billingUnit": "Per-second Firecracker microVM + GPU usage",
+    "nativeIntegrations": 50,
+    "selfHostable": false,
+    "sourceUrl": "https://fly.io/docs/about/pricing/",
+    "partnerUrl": "https://fly.io/docs/about/pricing/",
+    "partnerLabel": "Try Fly.io",
+    "specScore": {
+      "status": "scored",
+      "overall": 74,
+      "coverage": 1.0,
+      "range": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "vendor": "Vercel Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/vercel/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-seat Pro ($20/mo) + Fluid Compute usage",
+    "nativeIntegrations": 110,
+    "selfHostable": false,
+    "sourceUrl": "https://vercel.com/pricing",
+    "partnerUrl": "https://vercel.com/pricing",
+    "partnerLabel": "Try Vercel",
+    "specScore": {
+      "status": "scored",
+      "overall": 88,
+      "coverage": 1.0,
+      "range": [
+        88,
+        88
+      ]
+    }
+  },
+  {
+    "id": "cloudflare-workers-ai",
+    "name": "Cloudflare Workers & Pages",
+    "vendor": "Cloudflare Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/cloudflare-workers-ai/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free tier ($0 unlimited static bandwidth) or $5/mo Paid",
+    "nativeIntegrations": 120,
+    "selfHostable": false,
+    "sourceUrl": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "partnerUrl": "https://developers.cloudflare.com/workers/platform/pricing/",
+    "partnerLabel": "Try Cloudflare Workers & Pages",
+    "specScore": {
+      "status": "scored",
+      "overall": 96,
+      "coverage": 1.0,
+      "range": [
+        96,
+        96
+      ]
+    }
+  },
+  {
+    "id": "modal",
+    "name": "Modal",
+    "vendor": "Modal Labs Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/modal/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-second serverless GPU/CPU (pay only when running)",
+    "nativeIntegrations": 50,
+    "selfHostable": false,
+    "sourceUrl": "https://modal.com/pricing",
+    "partnerUrl": "https://modal.com/pricing",
+    "partnerLabel": "Try Modal",
+    "specScore": {
+      "status": "scored",
+      "overall": 83,
+      "coverage": 1.0,
+      "range": [
+        83,
+        83
+      ]
+    }
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "vendor": "Replicate Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/replicate/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-prediction or per-second GPU billing",
+    "nativeIntegrations": 90,
+    "selfHostable": false,
+    "sourceUrl": "https://replicate.com/pricing",
+    "partnerUrl": "https://replicate.com/pricing",
+    "partnerLabel": "Try Replicate",
+    "specScore": {
+      "status": "scored",
+      "overall": 80,
+      "coverage": 1.0,
+      "range": [
+        80,
+        80
+      ]
+    }
+  },
+  {
+    "id": "fal-ai",
+    "name": "Fal.ai",
+    "vendor": "Features and Labels Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/fal-ai/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-megapixel / per-second fast media inference",
+    "nativeIntegrations": 80,
+    "selfHostable": false,
+    "sourceUrl": "https://fal.ai/pricing",
+    "partnerUrl": "https://fal.ai/pricing",
+    "partnerLabel": "Try Fal.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 81,
+      "coverage": 1.0,
+      "range": [
+        81,
+        81
+      ]
+    }
+  },
+  {
+    "id": "baseten",
+    "name": "Baseten",
+    "vendor": "Baseten Labs Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/baseten/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Per-minute dedicated GPU + serverless autoscaling",
+    "nativeIntegrations": 40,
+    "selfHostable": true,
+    "sourceUrl": "https://www.baseten.co/pricing",
+    "partnerUrl": "https://www.baseten.co/pricing",
+    "partnerLabel": "Try Baseten",
+    "specScore": {
+      "status": "scored",
+      "overall": 74,
+      "coverage": 1.0,
+      "range": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "id": "cerebras-inference",
+    "name": "Cerebras Inference",
+    "vendor": "Cerebras Systems",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/cerebras-inference/",
+    "startingPriceUsd": 0.1,
+    "billingUnit": "Per-1M tokens (~$0.10-$0.85/1M at 2,000+ tok/s)",
+    "nativeIntegrations": 45,
+    "selfHostable": false,
+    "sourceUrl": "https://www.cerebras.ai/pricing",
+    "partnerUrl": "https://www.cerebras.ai/pricing",
+    "partnerLabel": "Try Cerebras Inference",
+    "specScore": {
+      "status": "scored",
+      "overall": 88,
+      "coverage": 1.0,
+      "range": [
+        88,
+        88
+      ]
+    }
+  },
+  {
+    "id": "lambda-labs",
+    "name": "Lambda Cloud",
+    "vendor": "Lambda Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/lambda-labs/",
+    "startingPriceUsd": 25,
+    "billingUnit": "Hourly on-demand NVIDIA GPU (~$0.50-$2.99/hr)",
+    "nativeIntegrations": 30,
+    "selfHostable": true,
+    "sourceUrl": "https://lambda.ai/service/gpu-cloud#pricing",
+    "partnerUrl": "https://lambda.ai/service/gpu-cloud#pricing",
+    "partnerLabel": "Try Lambda Cloud",
+    "specScore": {
+      "status": "scored",
+      "overall": 57,
+      "coverage": 1.0,
+      "range": [
+        57,
+        57
+      ]
+    }
+  },
+  {
+    "id": "vast-ai",
+    "name": "Vast.ai",
+    "vendor": "Vast.ai Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/vast-ai/",
+    "startingPriceUsd": 10,
+    "billingUnit": "Marketplace hourly GPU rental (from ~$0.15/hr RTX 4090)",
+    "nativeIntegrations": 25,
+    "selfHostable": true,
+    "sourceUrl": "https://vast.ai/pricing",
+    "partnerUrl": "https://vast.ai/pricing",
+    "partnerLabel": "Try Vast.ai",
+    "specScore": {
+      "status": "scored",
+      "overall": 62,
+      "coverage": 1.0,
+      "range": [
+        62,
+        62
+      ]
+    }
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "vendor": "Supabase Inc.",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/supabase/",
+    "startingPriceUsd": 0,
+    "billingUnit": "Free ($0, 500MB) or Pro $25/mo (pgvector + Auth)",
+    "nativeIntegrations": 120,
+    "selfHostable": true,
+    "sourceUrl": "https://supabase.com/pricing",
+    "partnerUrl": "https://supabase.com/pricing",
+    "partnerLabel": "Try Supabase",
+    "specScore": {
+      "status": "scored",
+      "overall": 91,
+      "coverage": 1.0,
+      "range": [
+        91,
+        91
+      ]
+    }
+  },
+  {
+    "id": "coolify-cloud",
+    "name": "Coolify",
+    "vendor": "Coolify OSS",
+    "category": "ai-hosting",
+    "categoryLabel": "AI Cloud & VPS Hosting",
+    "profile": "/tools/coolify-cloud/",
+    "startingPriceUsd": 0,
+    "billingUnit": "100% Free Apache 2.0 self-hosted or $5/mo Cloud control plane",
+    "nativeIntegrations": 80,
+    "selfHostable": true,
+    "sourceUrl": "https://coolify.io/pricing/",
+    "partnerUrl": "https://coolify.io/pricing/",
+    "partnerLabel": "Try Coolify",
+    "specScore": {
+      "status": "scored",
+      "overall": 87,
+      "coverage": 1.0,
+      "range": [
+        87,
+        87
+      ]
+    }
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "title": "LLM-Review.com — 2027 Open LLM API, AI Agent & Workflow Benchmark Dataset (111 Platforms)",
+  "title": "LLM-Review.com — 2027 Open LLM API, AI Agent & Workflow Benchmark Dataset (230 Platforms)",
   "upload_type": "dataset",
-  "description": "Deterministic CC-BY-4.0 benchmark dataset comparing 111 LLM APIs, AI coding IDEs, AI workflow automation tools, RAG & agent builders, AI voice/video platforms, and AI cloud/VPS hosts compiled from published 2026-2027 vendor pricing schedules and documentation at https://llm-review.com/.",
+  "description": "Deterministic CC-BY-4.0 benchmark dataset comparing 230 LLM APIs, AI coding IDEs, AI workflow & scraping platforms, RAG/support/meeting agents, AI voice/video/image studios, AI SEO suites, and AI cloud/GPU hosts compiled from published 2026-2027 vendor pricing schedules at https://llm-review.com/.",
   "creators": [
     {
       "name": "Damari, Orel",
@@ -9,16 +9,17 @@
     }
   ],
   "license": "cc-by-4.0",
-  "version": "2.0.0",
-  "publication_date": "2027-01-01",
+  "version": "3.0.0",
+  "publication_date": "2027-01-02",
   "keywords": [
-    "LLM API pricing",
+    "LLM API pricing 2027",
     "AI workflow automation",
-    "AI agents",
-    "AI coding IDE",
+    "AI coding agents",
+    "AI video clipping",
+    "AI voice agents",
     "RAG benchmarks",
     "SaaS unit economics",
-    "2027 AI stack"
+    "serverless GPU pricing"
   ],
   "related_identifiers": [
     {
@@ -28,6 +29,11 @@
     },
     {
       "identifier": "https://llm-review.com/llm-pricing/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://llm-review.com/alternatives/",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
